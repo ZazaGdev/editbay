@@ -47,7 +47,7 @@
     },
     {
       "file": "CODE_OF_CONDUCT.md",
-      "match": "zazagdev@gmail.com",
+      "match": "contact@zazag.dev",
       "why": "the public author name and email"
     },
     {
@@ -57,7 +57,7 @@
     },
     {
       "file": "THIRD-PARTY-NOTICES.md",
-      "match": "zazagdev@gmail.com",
+      "match": "contact@zazag.dev",
       "why": "the public author name and email"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "file": "package.json",
-      "match": "zazagdev@gmail.com",
+      "match": "contact@zazag.dev",
       "why": "the public author name and email"
     },
     {
@@ -77,7 +77,7 @@
     },
     {
       "file": "resources/licences/README.txt",
-      "match": "zazagdev@gmail.com",
+      "match": "contact@zazag.dev",
       "why": "the public author name and email"
     },
     {

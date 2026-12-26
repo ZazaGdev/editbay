@@ -53,7 +53,7 @@ and the scripts used to build them.
 
 For at least three years from the date you received any Editbay installer, and for as long as
 that version is offered, anyone may ask for the complete Corresponding Source of the FFmpeg and
-FFprobe programs in it, by email to zazagdev@gmail.com or by an issue on this repository. It
+FFprobe programs in it, by email to contact@zazag.dev or by an issue on this repository. It
 will be provided either as a download at no charge or on a physical medium for no more than
 the cost of making and sending it. This offer is valid for anyone in possession of the
 installer, not only the person who downloaded it.

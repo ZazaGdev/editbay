@@ -42,7 +42,7 @@ libraries they contain and the scripts used to build them. For at least three
 years from the date you received this installer, and for as long as this version
 is offered, anyone who has it may ask for that complete source:
 
-  by email:  zazagdev@gmail.com
+  by email:  contact@zazag.dev
   or as an issue:  https://github.com/ZazaGdev/editbay/issues
 
 It will be provided as a download at no charge, or on a physical medium for no
